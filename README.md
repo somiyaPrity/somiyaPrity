@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Somiya 👋</h1>
-<p align="center">Backend .NET Developer | MSc in Computer Science</p>
+<p align="center">.NET Developer | MSc in Computer Science</p>
 
 ## 👩‍💻 About Me
 - 5 years of experience building backend systems with the .NET ecosystem
